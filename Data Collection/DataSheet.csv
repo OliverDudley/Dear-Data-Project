@@ -35,3 +35,66 @@ Timestamp,Station,Destination,Line,Reason for journey,How early for journey?,Dat
 31/10/2026 11:19:22,broxbourne ,rye house,greater anglia ,Commuting,23,31/10/2026
 02/11/2026 07:47:08,rye house,london liverpool st,greater anglia,Commuting,4,02/11/2026
 02/11/2026 12:03:04,london liverpool st,barbican ,Hammersmith and city,Commuting,3,02/11/2026
+02/11/2026 16:06:54,Farringdon ,london liverpool ,Elizabeth ,Commuting,4,02/11/2026
+02/11/2026 16:22:35,london liverpool st,broxbourne ,greater anglia,Commuting,4,02/11/2026
+02/11/2026 16:57:49,broxbourne,rye house,greater anglia,Commuting,17,02/11/2026
+03/11/2026 07:49:17,rye house,london liverpool st ,greater anglia,Commuting,1,03/11/2026
+03/11/2026 08:55:12,london liverpool st,barbican,Hammersmith and city,Commuting,0,03/11/2026
+03/11/2026 17:16:36,barbican ,kings cross,Hammersmith and city ,Commuting,3,03/11/2026
+03/11/2026 23:18:01,kings cross,Tottenham hale,victoria,Commuting,0,03/11/2026
+03/11/2026 23:34:23,Tottenham hale,broxbourne ,greater anglia ,Commuting,5,03/11/2026
+06/11/2026 09:09:13,rye house,Tottenham hale,greater anglia ,Commuting,22,06/11/2026
+06/11/2026 09:09:28,Tottenham hale,kings cross,victoria,Commuting,1,06/11/2026
+06/11/2026 09:09:44,kings cross,angel,northern ,Commuting,2,06/11/2026
+07/11/2026 18:23:31,kings cross,Tottenham hale,victoria,Commuting,1,07/11/2026
+07/11/2026 18:38:29,Tottenham hale,broxbourne ,greater anglia,Commuting,2,07/11/2026
+09/11/2026 12:38:22,broxbourne ,Tottenham hale,greater anglia,Pleasure,7,09/11/2026
+09/11/2026 13:17:53,Tottenham hale,kings cross,victoria,Pleasure,2,09/11/2026
+09/11/2026 13:18:25,kings cross,Baker st,metropolitan ,Pleasure,4,09/11/2026
+09/11/2026 21:32:03,Tottenham Court road,london liverpool st,central,Pleasure,0,09/11/2026
+09/11/2026 21:43:25,london liverpool st,broxbourne,greater anglia,Commuting,12,09/11/2026
+10/11/2026 17:38:53,rye house,Tottenham hale,greater anglia,Commuting,9,10/11/2026
+10/11/2026 18:33:13,Tottenham hale,kings cross,victoria ,Commuting,2,10/11/2026
+10/11/2026 23:16:50,kings cross,Tottenham hale,victoria,Commuting,0,10/11/2026
+10/11/2026 23:38:49,Tottenham hale,seven sisters,victoria,Commuting,4,10/11/2026
+10/11/2026 23:39:39,seven sisters,broxbourne ,greater anglia ,Commuting,2,10/11/2026
+11/11/2026 13:43:13,rye house,london liverpool st,greater anglia,Pleasure,7,11/11/2026
+11/11/2026 20:07:33,london liverpool st,barbican,Hammersmith and city,Pleasure,0,11/11/2026
+11/11/2026 20:08:06,barbican,london liverpool st,Hammersmith and city,Pleasure,0,11/11/2026
+11/11/2026 20:08:27,london liverpool st,broxbourne ,greater anglia,Pleasure,7,11/11/2026
+11/11/2026 20:08:51,broxbourne ,rye house,greater anglia,Pleasure,22,11/11/2026
+12/11/2026 18:14:33,rye house,ware,greater anglia,Pleasure,2,12/11/2026
+12/11/2026 23:13:40,ware,rye house,greater anglia ,Pleasure,3,12/11/2026
+16/11/2026 07:38:13,rye house,london liverpool st,greater anglia ,Commuting,9,16/11/2026
+16/11/2026 08:31:07,london liverpool st,barbican,Hammersmith and city,Commuting,1,16/11/2026
+16/11/2026 16:05:37,Faringdon ,london liverpool st,Hammersmith and city ,Commuting,0,16/11/2026
+16/11/2026 16:11:53,london liverpool st,broxbourne ,greater anglia,Commuting,14,16/11/2026
+17/11/2026 07:42:05,rye house,london liverpool st,greater anglia,Commuting,7,17/11/2026
+17/11/2026 08:47:22,london liverpool st ,barbican ,Hammersmith and city ,Commuting,2,17/11/2026
+17/11/2026 23:22:25,kings cross,seven sisters,victoria,Commuting,2,17/11/2026
+17/11/2026 23:22:45,seven sisters,Tottenham hale,victoria,Commuting,5,17/11/2026
+17/11/2026 23:23:04,Tottenham hale ,broxbourne ,greater anglia,Commuting,15,17/11/2026
+18/11/2026 16:39:21,rye house,Tottenham hale,greater anglia,Pleasure,2,18/11/2026
+18/11/2026 19:16:59,Tottenham hale,kings cross,victoria,Pleasure,0,18/11/2026
+18/11/2026 19:17:18,kings cross,Tottenham hale,victoria,Pleasure,2,18/11/2026
+18/11/2026 19:17:39,Tottenham hale,rye house,greater anglia,Pleasure,10,18/11/2026
+20/11/2026 13:38:21,broxbourne ,Tottenham hale,greater anglia,Pleasure,0,20/11/2026
+20/11/2026 14:09:16,Tottenham hale,kings cross,vicroria,Pleasure,1,20/11/2026
+20/11/2026 14:09:35,kings cross,angel,northern ,Pleasure,2,20/11/2026
+20/11/2026 16:44:50,angel,moorgate,northern ,Pleasure,0,20/11/2026
+20/11/2026 16:56:01,london liverpool st,rye house,greater anglia,Pleasure,15,20/11/2026
+23/11/2026 07:49:50,rye house,london liverpool st,greater anglia,Commuting,2,23/11/2026
+23/11/2026 08:43:30,london liverpool st,barbican,Hammersmith and city,Commuting,2,23/11/2026
+23/11/2026 15:16:22,Farringdon ,london liverpool st,metropolitan ,Commuting,2,23/11/2026
+23/11/2026 15:27:03,london liverpool st,broxbourne ,greater anglia,Commuting,2,23/11/2026
+23/11/2026 15:52:19,broxbourne ,rye house,greater anglia,Commuting,22,23/11/2026
+24/11/2026 07:46:59,rye house,london liverpool st,greater anglia ,Commuting,2,24/11/2026
+24/11/2026 08:35:15,london liverpool st ,barbican ,Hammersmith and city ,Commuting,1,24/11/2026
+24/11/2026 17:00:59,kings cross,Leicester Square ,piccadilly,Commuting,1,24/11/2026
+24/11/2026 22:00:53,Tottenham Court rd,london liverpool st,central,Commuting,0,24/11/2026
+24/11/2026 22:11:43,london liverpool st,broxbourne ,greater anglia,Commuting,13,24/11/2026
+01/12/2026 07:50:54,rye house,london liverpool st,greater anglia,Commuting,6,01/12/2026
+01/12/2026 08:40:25,london liverpool st,barbican,Hammersmith and city,Commuting,2,01/12/2026
+01/12/2026 23:26:39,kings cross,Tottenham hale,victoria,Commuting,3,01/12/2026
+01/12/2026 23:26:57,Tottenham hale,broxbourne ,greater anglia,Commuting,13,01/12/2026
+02/12/2026 07:40:47,rye house,Tottenham hale,greater anglia,Commuting,10,02/12/2026
