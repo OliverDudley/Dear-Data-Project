@@ -17,7 +17,7 @@ class ClockArm
     pushMatrix();
     translate(300, 300); // Move origin to center of the clock
     rotate(angle);       // Rotate clockwise
-    image(arm, 0, 0, width, height);
+    image(arm, 0, 0, (width-50), (height-100));
     popMatrix();
   }
 }
