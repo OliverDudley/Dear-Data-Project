@@ -1,29 +1,21 @@
 class ClockArm
 {
-  int time;
-  float angle;
-  color colour;
-  //PImage Arm; Potential to use image of clock arm for aesthetics
+  //int time;
+  //float angle;
+  
+  PImage arm;
 
   ClockArm() // Initialises Class
   {
-    rectMode(CORNER);
-    colour = color(255, 0, 0);
+    imageMode(CENTER);
+    arm = loadImage("ClockArm.png");
   }
 
-  void setColour(color inputColour) // Set colour attribute
-  {
-    colour = inputColour;
-  }
 
-  void setTime(color inputTime) // Set time attribute
-  {
-    colour = inputTime;
-  }
 
   void draw()
   {
-    fill(colour);
-    rect(300,300,50,10);
+    image(arm, 300, 300, width, height);
+    //rect(300,300,50,10);
   }
 }
