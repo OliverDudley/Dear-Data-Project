@@ -1,5 +1,8 @@
+import processing.sound.*;
+
 Clock clock;
 Data data;
+SoundFile tickSound;
 
 int currentIndex = 0;
 int lastStepTime = 0;
@@ -11,7 +14,12 @@ void setup()
 
   clock = new Clock();
   data = new Data();
-  lastStepTime = millis();
+
+  // Load and start looping the 8-second ticking clip
+  tickSound = new SoundFile(this, "clockTicking.mp3");
+  tickSound.loop();
+
+  lastStepTime = millis() - 100;
 }
 
 void draw()
