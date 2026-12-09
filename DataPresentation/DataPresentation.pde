@@ -3,7 +3,7 @@ Clock clock;
 void setup()
 {
   size(600, 600);
-  background(125);
+  background(0);
 
   clock = new Clock();
 }
